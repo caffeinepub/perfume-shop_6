@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "E-commerce website for perfumes. Users can browse, search, and purchase perfume products online. Store name is SYDU SCENTS.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-design-and-apply-a-cohesive-visual-theme-across-the-entire-site-an-elegant-luxury-aesthetic-using-warm-ivory-cream-backgrounds-deep-burgundy-or-rose-gold-accents-refined-serif-typography-for-headings-and-clean-sans-serif-for-body-text-layouts-should-feel-editorial-and-boutique-like",
+      "title": "Design and apply a cohesive visual theme across the entire site: an elegant, luxury aesthetic using warm ivory/cream backgrounds, deep burgundy or rose-gold accents, refined serif typography for headings, and clean sans-serif for body text. Layouts should feel editorial and boutique-like.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-homepage-with-a-full-width-hero-banner-a-featured-collections-section-and-a-curated-best-sellers-product-row-the-hero-should-have-a-tagline-and-a-call-to-action-button-linking-to-the-full-catalog",
+      "title": "Build a homepage with a full-width hero banner, a featured collections section, and a curated 'Best Sellers' product row. The hero should have a tagline and a call-to-action button linking to the full catalog.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-product-listing-catalog-page-that-displays-all-perfumes-as-a-responsive-grid-of-product-cards-each-card-shows-the-product-image-name-brand-price-and-an-add-to-cart-button-include-sidebar-or-top-bar-filters-to-filter-by-category-brand-and-price-range-include-a-search-bar-to-search-by-product-name-or-brand",
+      "title": "Build a product listing/catalog page that displays all perfumes as a responsive grid of product cards. Each card shows the product image, name, brand, price, and an 'Add to Cart' button. Include sidebar or top-bar filters to filter by category, brand, and price range. Include a search bar to search by product name or brand.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-product-detail-page-accessible-by-clicking-a-product-card-it-should-display-the-product-s-full-size-image-name-brand-price-description-fragrance-notes-top-middle-base-category-and-an-add-to-cart-button-with-quantity-selector",
+      "title": "Build a product detail page accessible by clicking a product card. It should display the product's full-size image, name, brand, price, description, fragrance notes (top, middle, base), category, and an 'Add to Cart' button with quantity selector.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-stored-in-frontend-state-users-can-add-items-from-the-catalog-or-detail-page-view-the-cart-as-a-slide-out-drawer-or-dedicated-page-adjust-quantities-remove-items-and-see-the-subtotal-cart-state-should-persist-across-page-navigation-within-the-session",
+      "title": "Implement a shopping cart stored in frontend state. Users can add items from the catalog or detail page, view the cart as a slide-out drawer or dedicated page, adjust quantities, remove items, and see the subtotal. Cart state should persist across page navigation within the session.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-checkout-flow-with-two-steps-1-a-shipping-information-form-name-email-address-city-postal-code-country-and-2-an-order-summary-page-showing-all-cart-items-shipping-details-and-a-total-on-confirmation-save-the-order-to-the-backend-and-display-a-success-screen-with-an-order-id",
+      "title": "Build a checkout flow with two steps: (1) a shipping information form (name, email, address, city, postal code, country) and (2) an order summary page showing all cart items, shipping details, and a total. On confirmation, save the order to the backend and display a success screen with an order ID.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-navigation-bar-with-the-store-logo-name-links-to-home-and-shop-catalog-a-search-icon-and-a-cart-icon-with-item-count-badge-navigation-should-be-responsive-with-a-mobile-hamburger-menu",
+      "title": "Create a navigation bar with the store logo/name, links to Home and Shop (catalog), a search icon, and a cart icon with item count badge. Navigation should be responsive with a mobile hamburger menu.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-render-a-luxurious-hero-banner-image-for-the-homepage-a-set-of-product-placeholder-images-for-each-perfume-one-per-product-and-a-store-logo-mark-all-served-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Generate and render a luxurious hero banner image for the homepage, a set of product placeholder images for each perfume (one per product), and a store logo mark — all served as static assets from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-all-occurrences-of-scent-and-co-and-any-variant-such-as-scent-co-with-sydu-scents-across-all-frontend-files-including-the-navigation-component-footer-component-homepage-page-titles-meta-tags-and-any-other-location-where-the-store-name-appears-as-visible-text-or-a-string-literal",
+      "title": "Replace all occurrences of 'Scent and Co' (and any variant such as 'Scent & Co') with 'SYDU SCENTS' across all frontend files, including the Navigation component, Footer component, HomePage, page titles, meta tags, and any other location where the store name appears as visible text or a string literal.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Product listing page with perfume catalog",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Product detail page with description, price, and images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Shopping cart functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Checkout flow with order summary",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Search and filter perfumes by category, brand, or price",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create a backend data model and API for perfume products. Each product should include: id, name, brand, category (e.g., floral, woody, fresh, oriental), description, price (in USD cents), stock quantity, fragrance notes (top, middle, base), and image filename. Seed the canister with at least 12 sample perfume products across multiple brands and categories.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Perfume Shop",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

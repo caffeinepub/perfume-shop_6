@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with luxury OKLCH color palette (ivory/cream backgrounds, deep burgundy primary, rose-gold accents), imports Playfair Display serif and Inter sans-serif fonts, and applies them to headings and body respectively.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom font families (Playfair Display serif, Inter sans), luxury color tokens (ivory, burgundy, roseGold scales), luxury box shadows, and slide-in animation keyframes.",
+  "frontend/src/hooks/useCart.ts": "React Context cart hook with add/update/remove/clear operations, subtotal/totalItems calculations, and sessionStorage persistence — fixed by replacing the forbidden `require()` call with a top-level ES import of `ExternalBlob` from `../backend`.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations: listing perfumes, searching perfumes, placing orders, and fetching a single order by ID.",
+  "frontend/src/components/Navigation.tsx": "Sticky navigation bar with logo (now branded \"SYDU SCENTS\"), desktop/mobile nav links, inline search, and cart badge.",
+  "frontend/src/components/CartDrawer.tsx": "Slide-out cart panel with item list, quantity controls, subtotal, and checkout CTA — \"Shop Now\" navigation now includes both required catalog search params.",
+  "frontend/src/components/ProductCard.tsx": "Reusable perfume product card with image, category badge, brand, name, price, and Add to Cart button; entire card is clickable to navigate to the product detail page.",
+  "frontend/src/components/FilterSidebar.tsx": "Filter sidebar with category checkboxes, brand checkboxes, and a dual-handle price range slider; shows a \"Clear All\" button when any filter is active.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand name updated to \"SYDU SCENTS\", navigation links, info links, copyright year, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Homepage with hero banner (alt text updated to \"SYDU SCENTS\"), featured collections, best sellers grid, and brand promise section.",
+  "frontend/src/pages/CatalogPage.tsx": "Product catalog page with real-time client-side filtering and responsive grid — updated `flex-shrink-0` to `shrink-0` per Tailwind v3.",
+  "frontend/src/pages/ProductDetailPage.tsx": "Product detail page with full image, fragrance notes, quantity selector, and Add to Cart — catalog navigation extracted to `goToCatalog()` helper with correct search params.",
+  "frontend/src/pages/CheckoutPage.tsx": "Two-step checkout (shipping form + order review) with backend order placement — catalog navigation extracted to `goToCatalog()` helper with correct search params.",
+  "frontend/src/pages/OrderSuccessPage.tsx": "Order confirmation page with order reference number and navigation actions — \"Continue Shopping\" now includes both required catalog search params.",
+  "frontend/src/App.tsx": "Main app with TanStack Router setup for all five routes; the `/catalog` route's `validateSearch` now uses `?? ''` with `string | undefined` input so both `category` and `q` are always present but never required at call sites.",
+  "frontend/index.html": "HTML entry point with browser tab title updated to \"SYDU SCENTS\"."
+}

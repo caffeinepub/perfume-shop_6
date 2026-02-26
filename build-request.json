@@ -1,0 +1,40 @@
+{
+  "kind": "build_request",
+  "title": "Rename store from 'Scent and Co' to 'SYDU SCENTS'",
+  "projectName": "SYDU SCENTS",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Replace all occurrences of 'Scent and Co' (and any variant such as 'Scent & Co') with 'SYDU SCENTS' across all frontend files, including the Navigation component, Footer component, HomePage, page titles, meta tags, and any other location where the store name appears as visible text or a string literal.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "change name from scent and co to SYDU SCENTS"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The navigation bar logo/name displays 'SYDU SCENTS'.",
+        "The footer brand name displays 'SYDU SCENTS'.",
+        "The homepage hero section and any taglines reference 'SYDU SCENTS' instead of the old name.",
+        "No instance of 'Scent and Co' or 'Scent & Co' remains in any user-facing text.",
+        "The browser tab title reflects 'SYDU SCENTS'."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not alter any layout, styling, color palette, or other visual design elements — only the store name string should change."
+  ],
+  "nonGoals": [
+    "Changing the backend canister name or any backend data.",
+    "Updating image assets or the logo mark graphic.",
+    "Any feature additions or UI redesign."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

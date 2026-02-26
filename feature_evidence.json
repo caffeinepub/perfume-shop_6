@@ -1,0 +1,27 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-all-occurrences-of-scent-and-co-and-any-variant-such-as-scent-co-with-sydu-scents-across-all-frontend-files-including-the-navigation-component-footer-component-homepage-page-titles-meta-tags-and-any-other-location-where-the-store-name-appears-as-visible-text-or-a-string-literal",
+      "featureTitle": "Replace all occurrences of 'Scent and Co' (and any variant such as 'Scent & Co') with 'SYDU SCENTS' across all frontend files, including the Navigation component, Footer component, HomePage, page titles, meta tags, and any other location where the store name appears as visible text or a string literal.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
